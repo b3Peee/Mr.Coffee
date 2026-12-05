@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Coffee - Menu</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Mr.Coffee</div>
+            <ul class="nav-menu">
+                <li><a href="./index.html" class="nav-link">Home</a></li>
+                <li><a href="./menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="./order.html" class="nav-link">Order</a></li>
+                <li><a href="./rewards.html" class="nav-link">Rewards</a></li>
+                <li><a href="./about.html" class="nav-link">About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="menu-page">
+        <div class="container">
+            <h1 class="menu-title">OUR MENU</h1>
+            
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="coffee">Coffee</button>
+                <button class="category-btn" data-category="non-coffee">Non-Coffee</button>
+                <button class="category-btn" data-category="pastries">Pastries</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <!-- Coffee Section -->
+            <section id="coffee" class="menu-section active">
+                <h2>Coffee</h2>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="iced-latte" data-price="23000">
+                        <img src="Asset/Ice Latte.png" alt="Iced Latte">
+                        <h3>ICED LATTE</h3>
+                        <p>Chilled milk meets bold espresso over ice</p>
+                        <span class="price">Rp 23.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="hot-latte" data-price="22000">
+                        <img src="Asset/Hot Latte.png" alt="Hot Latte">
+                        <h3>HOT LATTE</h3>
+                        <p>Steamed milk and bold espresso</p>
+                        <span class="price">Rp 22.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="ice-cappuccino" data-price="24000">
+                        <img src="Asset/Ice Cappuccino.png" alt="Ice Cappuccino">
+                        <h3>ICE CAPPUCCINO</h3>
+                        <p>Chilled espresso with cooling milk and cinnamon</p>
+                        <span class="price">Rp 24.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="cappuccino" data-price="22000">
+                        <img src="Asset/Cappuccino.png" alt="Cappuccino">
+                        <h3>CAPPUCCINO</h3>
+                        <p>Rich espresso with steamed milk and foam</p>
+                        <span class="price">Rp 22.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="americano" data-price="22000">
+                        <img src="Asset/Ice Americano.png" alt="Americano">
+                        <h3>AMERICANO</h3>
+                        <p>Bold espresso mellowed with water</p>
+                        <span class="price">Rp 22.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="hot-americano" data-price="20000">
+                        <img src="Asset/Hot Americano.png" alt="Hot Americano">
+                        <h3>HOT AMERICANO</h3>
+                        <p>Rich, smooth espresso diluted with hot water</p>
+                        <span class="price">Rp 20.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="caramel-latte" data-price="28000">
+                        <img src="Asset/Caramel Latte.png" alt="Caramel Latte">
+                        <h3>CARAMEL LATTE</h3>
+                        <p>Espresso, milk, and sweet caramel syrup</p>
+                        <span class="price">Rp 28.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="choco-frappe" data-price="32000">
+                        <img src="Asset/Choco Frappe.png" alt="Choco Frappe">
+                        <h3>CHOCO FRAPPE</h3>
+                        <p>Blended ice, chocolate, and creamy delight</p>
+                        <span class="price">Rp 32.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Non-Coffee Section -->
+            <section id="non-coffee" class="menu-section">
+                <h2>Non-Coffee</h2>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="ice-matcha" data-price="18000">
+                        <img src="Asset/Ice Matcha.png" alt="Ice Matcha">
+                        <h3>ICE MATCHA</h3>
+                        <p>Creamy green tea blend over ice</p>
+                        <span class="price">Rp 18.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="lemonade" data-price="16000">
+                        <img src="Asset/Lemonade.png" alt="Lemonade">
+                        <h3>LEMONADE</h3>
+                        <p>Fresh squeezed lemon with a sweet finish</p>
+                        <span class="price">Rp 16.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="ice-chocolate" data-price="24000">
+                        <img src="Asset/Ice Chocolate.png" alt="Ice Chocolate">
+                        <h3>ICE CHOCOLATE</h3>
+                        <p>Rich cocoa chilled to perfection</p>
+                        <span class="price">Rp 24.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="strawberry-smoothie" data-price="20000">
+                        <img src="Asset/Strberry Smoothie.png" alt="Strawberry Smoothie">
+                        <h3>STRAWBERRY SMOOTHIE</h3>
+                        <p>Blended strawberries and creamy goodness</p>
+                        <span class="price">Rp 20.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pastries Section -->
+            <section id="pastries" class="menu-section">
+                <h2>Pastries</h2>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="cinnamon-roll" data-price="25000">
+                        <img src="Asset/Cinnamon Roll.png" alt="Cinnamon Roll">
+                        <h3>CINNAMON ROLL</h3>
+                        <p>Soft, sweet spiral with cinnamon filling</p>
+                        <span class="price">Rp 25.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="croissant" data-price="20000">
+                        <img src="Asset/Croissant1.png" alt="Croissant">
+                        <h3>CROISSANT</h3>
+                        <p>Flaky, buttery, crescent-shaped pastry</p>
+                        <span class="price">Rp 20.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="blueberry-cake" data-price="28000">
+                        <img src="Asset/Blueberry Cake.png" alt="Blueberry Cake">
+                        <h3>BLUEBERRY CAKE</h3>
+                        <p>Dense cake slice with blueberries</p>
+                        <span class="price">Rp 28.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="pain-au-chocolat" data-price="24000">
+                        <img src="Asset/Pain Au Chocolat.png" alt="Pain Au Chocolat">
+                        <h3>PAIN AU CHOCOLAT</h3>
+                        <p>Buttery pastry with chocolate center</p>
+                        <span class="price">Rp 24.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Desserts Section -->
+            <section id="desserts" class="menu-section">
+                <h2>Desserts</h2>
+                <div class="menu-grid">
+                    <div class="menu-item" data-item="strawberry-shortcake" data-price="32000">
+                        <img src="Asset/Strawberry Shortcake.png" alt="Strawberry Shortcake">
+                        <h3>STRAWBERRY SHORTCAKE</h3>
+                        <p>Light sponge cake layered with fresh strawberries</p>
+                        <span class="price">Rp 32.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="creme-brulee" data-price="38000">
+                        <img src="Asset/Creme Brulee.png" alt="Creme Brulee">
+                        <h3>CREME BRULEE</h3>
+                        <p>Rich vanilla custard with a caramelized sugar top</p>
+                        <span class="price">Rp 35.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="chocolate-tart" data-price="28000">
+                        <img src="Asset/Chocolate Tart.png" alt="Chocolate Tart">
+                        <h3>CHOCOLATE TART</h3>
+                        <p>Crisp tart shell filled with rich chocolate ganache</p>
+                        <span class="price">Rp 28.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-item="cheesecake" data-price="30000">
+                        <img src="Asset/Cheesecake.png" alt="Cheesecake">
+                        <h3>CHEESECAKE</h3>
+                        <p>Dense, creamy cheesecake with graham crust</p>
+                        <span class="price">Rp 30.000</span>
+                        <div class="order-controls">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus">-</button>
+                                <span class="quantity">1</span>
+                                <button class="qty-btn plus">+</button>
+                            </div>
+                            <button class="add-to-cart-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <h3>Mr. Coffee</h3>
+            <div class="footer-address">
+                <p>Jl. Raya Kb. Jeruk No.27, RT.1/RW.9, Kemanggisan, Kec. Palmerah, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530</p>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <img src="Asset/Youtube.png" alt="YouTube" class="social-icon">
+                </a>
+                <a href="#" class="social-link">
+                    <img src="Asset/Instagram.png" alt="Instagram" class="social-icon">
+                </a>
+                <a href="#" class="social-link">
+                    <img src="Asset/Whatsapp.png" alt="WhatsApp" class="social-icon">
+                </a>
+            </div>
+        </div>
+        <div class="footer-right">
+            <h4>Contact Us</h4>
+            <p>📧 Mr.Coffee@gmail.com</p>
+            <p>📞 0812-3456-7890</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="./menu.js"></script>
+</body>
+</html>
